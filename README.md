@@ -2,11 +2,13 @@
 
 Basically I have a friend who could not stop complaining about this gray bar that appears at the top of the Mac Weather app whenever it is placed in fullscreen. For the past few years, every single time a macOS update dropped without a fix, I would receive a screenshot with an attached message containing a lamentation of some sort.
 
-![Weather app screenshot (has huge gray bar)](./weather-app-screenshot.png)
+![Weather app screenshot (has huge gray bar)](weather-app-screenshot.png)
 
 Recently, this unnamed friend went on to make their own weather app, which I found quite cool and admirable. However, I did wish that Apple's beautiful Weather app could be just a little more perfect. So, I fixed it:
 
-![Fixed Weather app screenshot (no gray bar!)](./fixed-weather-app-screenshot.png)
+![Fixed Weather app screenshot (no gray bar!)](fixed-weather-app-screenshot.png)
+
+This fix is confirmed working on macOS 27.2.1; however, funny enough, the bug report I also submitted recently may have been successful, as on macOS 27.3, the issue seems to have been resolved! So basically this repository is only interesting for anyone on macOS 27.2.1 or below. (If you need a fix for this, consider just updating instead of using this repository)
 
 ## What is it?
 
@@ -70,7 +72,7 @@ Apple's `Weather.app` is signed as a platform binary with Apple-private entitlem
 * `patch_weather.py` — CLI entry point and atomic bundle cloning/orchestration
 * `patcher/` — Mach-O `LC_LOAD_DYLIB` injector (`macho.py`), patch registry (`registry.py`), and bottom-up `codesign` helper (`signing.py`)
 * `patches/fullscreen_titlebar/` — Objective-C AppKit fix (`WeatherFullscreenFix.m`) and patch module (`patch.py`)
-* `docs/apple-feedback-report.md` — Clean-room root-cause summary
+* `docs/detailed-feedback-report.md` — Clean-room root-cause summary
 * `tests/` — Unit and integration tests (`python3 -B -m unittest discover -s tests -v`)
 
 ## Attributions, Credits, Comments

@@ -1,4 +1,4 @@
-# Apple Feedback Assistant Report: Weather.app Displays a Gray Titlebar/Toolbar Bar in Full Screen
+# Apple Feedback Assistant Report (Which I don't need to submit anymore because it's fixed already): Weather.app Displays a Gray Titlebar/Toolbar Bar in Full Screen
 
 ## Summary
 When `Weather.app` (`com.apple.weather`, v6.0 build `1474.0.1`) enters macOS Full Screen on macOS `27.2.1` (`26B131`), a horizontal gray translucent bar renders across the top of the window directly beneath the menu bar instead of allowing the weather sky canvas to extend seamlessly behind the full-screen toolbar controls.
